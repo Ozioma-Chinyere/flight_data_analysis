@@ -1,0 +1,6 @@
+"delay_type","total_minutes","delayed_flights_count"
+"LateAircraftDelay","84052526.0","1740196"
+"CarrierDelay","66367020.0","1678566"
+"NASDelay","52159839.0","1811605"
+"WeatherDelay","10324917.0","184606"
+"SecurityDelay","302626.0","10798"
